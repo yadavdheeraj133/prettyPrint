@@ -1,0 +1,6 @@
+.env.loadtest*
+!.env.loadtest.example
+node_modules/
+tools/k6
+results/*
+!results/.gitkeep

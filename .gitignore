@@ -1,0 +1,25 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Generated builds
+dist/
+build/
+coverage/
+
+# Runtime uploads
+/backend/src/uploads/
+
+# Database backups
+/backup.sql
+
+# Logs
+*.log
+
+# Private keys
+*.pem
+*.key
